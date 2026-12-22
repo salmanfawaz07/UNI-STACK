@@ -1,0 +1,14 @@
+{
+  "name": "unistack",
+  "version": "1.0.0",
+  "description": "UniStack - student tools, academic vault, project lab and store",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "reset-password": "node --disable-warning=ExperimentalWarning server/reset-password.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/api.test.js"
+  },
+  "engines": { "node": ">=22.13" }
+}

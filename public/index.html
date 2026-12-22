@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UniStack — Survive the Semester. Stack Your Success.</title>
+<meta name="description" content="Attendance, marks and CGPA calculators, study resources, project ideas and a resume builder for university students.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:wght@400;500;700&family=Gloria+Hallelujah&family=Caveat&family=Indie+Flower&family=Patrick+Hand&family=Shadows+Into+Light&family=Dancing+Script&family=Architects+Daughter&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<div id="banner"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="/"><span>U</span>Uni<b>Stack</b></a>
+    <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav id="links">
+      <a href="/">Home</a><a href="/tools">Tools</a><a href="/vault">Vault</a><a href="/projects">Projects</a>
+      <a href="/opportunities">Opportunities</a><a href="/store">Store</a><a href="/pricing" class="pro-link">Pro</a>
+    </nav>
+    <div id="account"></div>
+  </div>
+</header>
+<main id="app" class="wrap" tabindex="-1"></main>
+<footer><div class="wrap">
+  <p>UniStack © <span id="year"></span> — Survive the Semester. Stack Your Success.</p>
+  <p><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><span id="contact"></span></p>
+</div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>UniStack needs JavaScript.</noscript>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>
